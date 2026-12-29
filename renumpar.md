@@ -1,4 +1,4 @@
-## BLUPF90+ Parameter File (`renum.par`) Breakdown
+## Renumf90 Parameter File (`renum.par`) Breakdown
 
 > **Workflow Note:** In this pipeline, we only write the input parameter file (`renum.par`) for **`renumf90`**. Running `renumf90` automatically renumbers the pedigree and data files and generates the final parameter file (`renf90.par`) required by **`blupf90+`**.
 
