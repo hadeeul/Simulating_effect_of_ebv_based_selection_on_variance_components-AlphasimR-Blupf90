@@ -34,12 +34,7 @@ The workflow automates data exchange between R and BLUPF90 across **10 generatio
 | File / Folder | Description |
 | :--- | :--- |
 | **[`expected_output/`](./expected_output)** | Directory containing final aggregated results and summary visualizations across all 20 replicates. |
-| **[`expected_output/description_about_output.md`](./expected_output/description_about_output.md)** | Overview of all output tables, plots, and excluded intermediate folders. |
-| **[`expected_output/all_20_replicates_raw.csv`](./expected_output/all_20_replicates_raw.csv)** | Generation-by-generation phenotypic ADG across all 20 replicates (Gen 0–10). |
-| **[`expected_output/phenotypic_improvement_20reps_summary.csv`](./expected_output/phenotypic_improvement_20reps_summary.csv)** | Mean, SD, SE, and per-generation phenotypic gain summary. |
-| **[`expected_output/gen10_VCE_20reps_with_mean.csv`](./expected_output/gen10_VCE_20reps_with_mean.csv)** | Generation 10 AI-REML variance component estimates (`Va`, `Vc`, `Ve`, `Vp`, `h2`, `c2`, `e2`). |
-| **[`expected_output/ADG_curve_20reps.png`](./expected_output/ADG_curve_20reps.png)** | Phenotypic ADG progression curve across generations. |
-| **[`expected_output/Gen10_VCE_comparison_plot_5dec.pdf`](./expected_output/Gen10_VCE_comparison_plot_5dec.pdf)** | Comparison of true base variance ratios vs. Generation 10 AI-REML estimates. |
+| **[`expected_output/description_about_output.md`](./expected_output/description_about_output.md)** | Detailed description of all output `.csv` tables, plots, and excluded intermediate folders. |
 | **[`simulation_blup_vce.R`](./simulation_blup_vce.R)** | Main automated R simulation script integrating `AlphaSimR` and `BLUPF90+`. |
 | **[`functions.md`](./functions.md)** | Detailed documentation of all custom R functions (`makenextgen`, `makepheno`, `run_blup_fnc`, `mate_from_ebv`, `estimate_gen10_vce`). |
 | **[`parameters.md`](./parameters.md)** | Biological and quantitative genetics input parameters and literature references. |
@@ -47,7 +42,6 @@ The workflow automates data exchange between R and BLUPF90 across **10 generatio
 | **[`.gitignore`](./.gitignore)** | Exclusion rules omitting large intermediate replicate folders (`rep_1/`–`rep_20/`) and third-party `.exe` binaries. |
 | **[`LICENSE`](./LICENSE)** | MIT License governing repository usage. |
 | **[`README.md`](./README.md)** | Main project overview, workflow, prerequisites, and usage instructions. |
-
 ## Simulation Parameters
 
 | Parameter | Symbol | Value | Description |
