@@ -2,7 +2,7 @@
 
 An automated breeding simulation pipeline integrating **AlphaSimR** and the **BLUPF90** software suite (`RENUMF90` and `BLUPF90+`). This project simulates 10 generations of directional selection for Average Daily Gain (ADG) incorporating common maternal environmental effects (c²), tracks phenotypic response across 20 replicates, and evaluates the impact of truncation selection on variance components using AI-REML (`OPTION method VCE`).
 
----
+
 
 ## Overview & Simulation Pipeline
 
@@ -29,7 +29,7 @@ The workflow automates data exchange between R and BLUPF90 across **10 generatio
    * Uses the accumulated dataset at Generation 10 from each replicate to run AI-REML (`OPTION method VCE`) in `BLUPF90+`.
    * Compares estimated heritability (h²), common maternal environment (c²), and residual variance (e²) ratios against true base-population parameters to quantify selection-induced variance changes.
 
----
+
 
 ## Simulation Parameters
 
@@ -45,8 +45,9 @@ The workflow automates data exchange between R and BLUPF90 across **10 generatio
 | **Selected Dams / Gen** | nFemale | `200` | Top 200 EBV-ranked females per generation |
 | **Progeny per Dam** | noOffspring | `4` | 800 total offspring per generation |
 | **Replications** | n_reps | `20` | Independent stochastic simulation runs |
+**Note:** Detailed literature sources for the biological parameters are documented in [`parameters.md`](parameters.md).
 
----
+
 
 ## Output Directory Structure
 
@@ -82,7 +83,7 @@ blup_selection_output/
 └── Gen10_VCE_comparison_plot_5dec.pdf        # Base vs. Gen 10 variance component comparison
 ```
 
----
+
 
 ## Prerequisites & Dependencies
 
@@ -110,7 +111,7 @@ install.packages(c("AlphaSimR", "dplyr", "tidyr", "ggplot2"))
    ```
 4. Inspect generated summary `.csv` files and visualization `.png`/`.pdf` outputs in `blup_selection_output/`.
 
----
+
 
 ## Author
 
@@ -122,7 +123,7 @@ Faculty of Animal Husbandry
 
 Bangladesh Agricultural University,Mymensingh,Bangladesh
 
----
+
 
 ## License
 
