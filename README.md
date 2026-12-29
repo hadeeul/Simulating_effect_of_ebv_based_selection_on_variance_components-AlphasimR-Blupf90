@@ -112,7 +112,7 @@ install.packages(c("AlphaSimR", "dplyr", "tidyr", "ggplot2"))
 ```
 
 ### External Binaries
-* **BLUPF90 Suite** (`renumf90.exe` and `blupf90+.exe`) — Not included in this repository. Please download the official binaries directly from the [BLUPF90 Official Website](http://nce.ads.uga.edu/wiki/doku.php) (University of Georgia) and place them in your root project directory (`exe_dir`) before running the script.
+* **BLUPF90 Suite** (`renumf90.exe` and `blupf90+.exe`) — Not included in this repository. Please download the official binaries directly from the [BLUPF90 Official Website](https://nce.ads.uga.edu/html/projects/programs/) (University of Georgia) and place them in your root project directory (`exe_dir`) before running the script.
 
 ## Usage
 
