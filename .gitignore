@@ -1,0 +1,30 @@
+# Executables (BLUPF90 binaries)
+*.exe
+
+# Simulation output directories (140 replicate/generation folders)
+blup_selection_output/rep_*/
+rep_*/
+
+# BLUPF90 intermediate and output files
+*.ord
+*.inb
+*.fields
+*.tables
+*.mdb
+*.log
+renf90.dat
+renf90.par
+renadd*.ped
+solutions
+AI_inv.txt
+bluppar.txt
+
+# R & RStudio temporary files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
