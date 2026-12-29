@@ -45,6 +45,8 @@ The workflow automates data exchange between R and BLUPF90 across **10 generatio
 | **Selected Dams / Gen** | nFemale | `200` | Top 200 EBV-ranked females per generation |
 | **Progeny per Dam** | noOffspring | `4` | 800 total offspring per generation |
 | **Replications** | n_reps | `20` | Independent stochastic simulation runs |
+
+
 **Note:** Detailed literature sources for the biological parameters are documented in [`parameters.md`](parameters.md).
 
 
