@@ -41,7 +41,7 @@ The workflow automates data exchange between R and BLUPF90 across **10 generatio
 | **[`parameters_file.md`](./parameters_file.md)** | Line-by-line breakdown of BLUPF90 parameter files (`renum.par` and `bluppar.txt`). |
 | **[`.gitignore`](./.gitignore)** | Exclusion rules omitting large intermediate replicate folders (`rep_1/`–`rep_20/`) and third-party `.exe` binaries. |
 | **[`LICENSE`](./LICENSE)** | MIT License governing repository usage. |
-| **[`README.md`](./README.md)** | Main project overview, workflow, prerequisites, and usage instructions. |
+
 ## Simulation Parameters
 
 | Parameter | Symbol | Value | Description |
