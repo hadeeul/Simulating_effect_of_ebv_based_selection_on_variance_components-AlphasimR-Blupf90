@@ -114,9 +114,12 @@ install.packages(c("AlphaSimR", "dplyr", "tidyr", "ggplot2"))
 
 ## Author
 
-**Hadeeul Islam**  
+**Hadeeul Islam**
+
 Undergrade Student of 
+
 Faculty of Animal Husbandry
+
 Bangladesh Agricultural University,Mymensingh,Bangladesh
 
 ---
