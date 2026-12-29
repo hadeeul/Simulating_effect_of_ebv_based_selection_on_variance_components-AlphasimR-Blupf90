@@ -115,6 +115,14 @@ install.packages(c("AlphaSimR", "dplyr", "tidyr", "ggplot2"))
 
 
 
+## Repository Exclusions (`.gitignore`)
+
+To keep the repository lightweight and adhere to third-party licensing terms, the following files and directories are excluded from version control via `.gitignore` (and will be generated automatically when you run the R script):
+
+* **BLUPF90 Binaries (`*.exe`):** External executables (`renumf90.exe` and `blupf90+.exe`) are omitted and must be downloaded from the official BLUPF90 website.
+* **Replicate Subdirectories (`rep_1/` – `rep_20/`):** All 140 intermediate generation folders (`20 replicates × 7 selection generations`) containing raw generation data, pedigree files, renumbered matrices, and solver logs are excluded to avoid large storage overhead (~8–9 GB).
+* **Tracked Outputs:** Final aggregated summary `.csv` tables and summary plots (`.png` and `.pdf`) remain tracked in the repository for direct inspection.
+
 ## Author
 
 **Hadeeul Islam**
